@@ -21,7 +21,7 @@ export default function BookingSection() {
 						Book via WhatsApp
 					</a>
 					<a
-						href='https://calendly.com/eaglesvisiondrivingschool/30min'
+						href='https://calendly.com/eaglesvisiondrivingschool/30?month=2025-09'
 						target='_blank'
 						rel='noopener noreferrer'
 						className={styles.outlineButton}>
